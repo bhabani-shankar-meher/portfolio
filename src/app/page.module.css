@@ -1,0 +1,422 @@
+/* ─── Hero ────────────────────────────────────────────────── */
+.hero {
+  position: relative;
+  min-height: calc(100vh - 72px);
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  padding: 80px 0;
+}
+
+.heroBg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.orb1 {
+  position: absolute;
+  top: -10%;
+  left: -5%;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(ellipse, rgba(137, 206, 255, 0.07) 0%, transparent 70%);
+  border-radius: 50%;
+}
+
+.orb2 {
+  position: absolute;
+  bottom: -10%;
+  right: 5%;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(ellipse, rgba(60, 221, 199, 0.05) 0%, transparent 70%);
+  border-radius: 50%;
+}
+
+.grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(137, 206, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(137, 206, 255, 0.025) 1px, transparent 1px);
+  background-size: 60px 60px;
+}
+
+.heroInner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.heroContent {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  background: rgba(60, 221, 199, 0.08);
+  border: 1px solid rgba(60, 221, 199, 0.2);
+  border-radius: 9999px;
+  width: fit-content;
+}
+
+.badgeDot {
+  width: 6px;
+  height: 6px;
+  background: var(--tertiary);
+  border-radius: 50%;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.4; }
+}
+
+.heroTitle {
+  color: var(--on-surface);
+  max-width: 560px;
+}
+
+.heroBio {
+  font-size: 1.05rem;
+  line-height: 1.75;
+  color: var(--on-surface-variant);
+  max-width: 520px;
+}
+
+.heroStats {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  padding: 20px 0;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.statValue {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--primary);
+  letter-spacing: -0.03em;
+  line-height: 1;
+}
+
+.statLabel {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--on-surface-variant);
+  letter-spacing: 0.03em;
+}
+
+.statDivider {
+  width: 1px;
+  height: 40px;
+  background: var(--outline-variant);
+  opacity: 0.4;
+}
+
+.heroCta {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+/* Code Card Visual */
+.heroVisual {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: flex-end;
+}
+
+.codeCard {
+  width: 100%;
+  max-width: 440px;
+  background: var(--surface-container);
+  border: 1px solid rgba(69, 70, 77, 0.3);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 0 60px rgba(137, 206, 255, 0.08), 0 0 120px rgba(0, 26, 41, 0.5);
+}
+
+.codeCardHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 16px;
+  background: var(--surface-container-high);
+  border-bottom: 1px solid rgba(69, 70, 77, 0.2);
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.codeCardTitle {
+  margin-left: 8px;
+  font-family: 'Inter', monospace;
+  font-size: 0.75rem;
+  color: var(--on-surface-variant);
+}
+
+.code {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 0.8rem;
+  line-height: 1.7;
+  color: #89ceff;
+  padding: 20px;
+  white-space: pre;
+  tab-size: 2;
+}
+
+.floatingChips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: flex-end;
+  max-width: 440px;
+}
+
+/* ─── Section Headers ─────────────────────────────────────── */
+.sectionHeader {
+  max-width: 680px;
+  margin-bottom: 56px;
+}
+
+.sectionDesc {
+  margin-top: 12px;
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.sectionRow {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: 48px;
+  gap: 24px;
+}
+
+/* ─── Philosophy Grid ─────────────────────────────────────── */
+.philosophyGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.philosophyCard {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.philosophyIcon {
+  font-size: 1.75rem;
+  color: var(--primary);
+  line-height: 1;
+}
+
+.philosophyTitle {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--on-surface);
+}
+
+.philosophyDesc {
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+/* ─── Projects Grid ───────────────────────────────────────── */
+.projectsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.projectCard {
+  position: relative;
+  background: var(--surface-container-low);
+  border-radius: 16px;
+  overflow: hidden;
+  transition: transform 0.25s ease, background 0.25s ease;
+}
+
+.projectCard:hover {
+  transform: translateY(-4px);
+  background: var(--surface-container-high);
+}
+
+.projectCardFeatured {
+  grid-column: span 2;
+}
+
+.projectCardInner {
+  padding: 32px;
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  height: 100%;
+}
+
+.projectMeta { margin-bottom: 4px; }
+
+.projectTitle {
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--on-surface);
+}
+
+.projectDesc {
+  font-size: 0.9rem;
+  line-height: 1.7;
+  flex: 1;
+}
+
+.projectMetrics {
+  display: flex;
+  gap: 24px;
+  padding: 16px;
+  background: var(--surface-container-highest);
+  border-radius: 8px;
+  margin: 4px 0;
+}
+
+.metric {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.metricValue {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--primary);
+  letter-spacing: -0.02em;
+}
+
+.metricLabel {
+  font-size: 0.7rem;
+  font-weight: 500;
+  color: var(--on-surface-variant);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.projectTags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.projectGlow {
+  position: absolute;
+  bottom: -40px;
+  right: -40px;
+  width: 200px;
+  height: 200px;
+  background: radial-gradient(ellipse, var(--glow-color, #89ceff) 0%, transparent 70%);
+  opacity: 0.04;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+.projectCard:hover .projectGlow { opacity: 0.08; }
+
+/* ─── Arsenal Grid ────────────────────────────────────────── */
+.arsenalGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.arsenalCard {}
+
+.arsenalTags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* ─── CTA Section ─────────────────────────────────────────── */
+.ctaSection {
+  position: relative;
+  overflow: hidden;
+}
+
+.ctaInner {
+  position: relative;
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.ctaGlow {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 600px;
+  height: 300px;
+  background: radial-gradient(ellipse, rgba(137, 206, 255, 0.07) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.ctaTitle {
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+}
+
+.ctaDesc {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  max-width: 480px;
+}
+
+.ctaButtons {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 8px;
+}
+
+/* ─── Responsive ──────────────────────────────────────────── */
+@media (max-width: 1024px) {
+  .heroInner { grid-template-columns: 1fr; gap: 48px; }
+  .heroVisual { align-items: flex-start; }
+  .philosophyGrid { grid-template-columns: repeat(2, 1fr); }
+  .projectsGrid { grid-template-columns: 1fr; }
+  .projectCardFeatured { grid-column: span 1; }
+  .arsenalGrid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 768px) {
+  .hero { padding: 48px 0; min-height: auto; }
+  .heroStats { gap: 20px; flex-wrap: wrap; }
+  .philosophyGrid { grid-template-columns: 1fr; }
+  .arsenalGrid { grid-template-columns: 1fr; }
+  .sectionRow { flex-direction: column; align-items: flex-start; }
+  .codeCard { max-width: 100%; }
+}
