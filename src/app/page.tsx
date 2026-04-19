@@ -80,13 +80,13 @@ export default function HomePage() {
 
 const architect = {
   name: "Bhabani Shankar",
-  stack: ["React","Node.js","Go",
-          "AWS","PostgreSQL"],
+  stack: ["React", "Next.js", Node.js","Express",
+          "AWS", "TypeScript", "MongoDB],
   philosophy: "precision first",
 };`}</pre>
               </div>
               <div className={styles.floatingChips}>
-                {['Next.js', 'Go', 'AWS', 'Kubernetes', 'GraphQL'].map((t) => (
+                {['Next.js', 'React', 'JavaScript', 'AWS', 'Node.js', 'GraphQL', "TypeScript", "REST API", "MongoDB"].map((t) => (
                   <span key={t} className="chip chip-primary">{t}</span>
                 ))}
               </div>

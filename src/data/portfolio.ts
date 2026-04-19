@@ -7,10 +7,10 @@ export const personal = {
   title: "Senior Full-Stack Engineer",
   tagline: "Architecting Digital Scalability.",
   bio: "I am Bhabani Shankar Meher, a Senior Full-Stack Engineer dedicated to the craft of precision. I build high-performance systems where architectural integrity meets seamless user experience.",
-  yearsExperience: "10+",
-  github: "https://github.com/",
-  linkedin: "https://linkedin.com/in/",
-  email: "bhabani@example.com",
+  yearsExperience: "5+",
+  github: "https://github.com/bhabani-shankar-meher",
+  linkedin: "https://www.linkedin.com/in/bhabani-shankar-meher/",
+  email: "bhabani.meher@outlook.com",
   location: "India (Remote-First)",
 };
 
@@ -147,7 +147,7 @@ export const engineeringImpact = [
     description:
       "Redesigned authentication infrastructure for high-security enterprise environments. Reduced login friction by 40% while maintaining strict compliance standards.",
     impact: "40% reduction in login friction",
-    tags: ["Node.js", "OAuth2", "Redis", "AWS Cognito"],
+    tags: ["Next.js", "React", "TypeScript", "OAuth2", "Redis", "AWS", "GraphQL"],
   },
   {
     title: "HP Supplies",
@@ -155,7 +155,7 @@ export const engineeringImpact = [
     description:
       "End-to-end management of the ink and toner subscription ecosystem. Optimized checkout flows resulting in a 15% increase in conversion rates globally.",
     impact: "15% conversion rate lift",
-    tags: ["React", "Next.js", "Stripe", "GraphQL"],
+    tags: ["React", "JavaScript", "TypeScript", "Node.js", "REST API"],
   },
   {
     title: "Hardware Recycling Portal",
