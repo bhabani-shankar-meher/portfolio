@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { education, certifications, personal } from '@/data/portfolio';
 import styles from './page.module.css';
+import ContactForm from './ContactForm';
 
 export const metadata: Metadata = {
   title: 'Education & Contact',
@@ -38,8 +39,8 @@ export default function EducationPage() {
             <h2>Academic Foundation</h2>
           </div>
           <div className={styles.educationGrid}>
-            {education.map((edu, i) => (
-              <div key={i} className={`card card-accent ${styles.eduCard}`}>
+            {education.map((edu) => (
+              <div key={edu.degree} className={`card card-accent ${styles.eduCard}`}>
                 <div className={styles.eduLogoWrap}>
                   <div className={styles.eduLogo}>{edu.logo}</div>
                 </div>
@@ -65,8 +66,8 @@ export default function EducationPage() {
             <h2>Professional Certifications</h2>
           </div>
           <div className={styles.certGrid}>
-            {certifications.map((cert, i) => (
-              <div key={i} className={`card ${styles.certCard}`}>
+            {certifications.map((cert) => (
+              <div key={cert.name} className={`card ${styles.certCard}`}>
                 <div className={styles.certBadge}>
                   <span className="chip chip-primary">{cert.badge}</span>
                 </div>
@@ -163,39 +164,7 @@ export default function EducationPage() {
             {/* Right: Form */}
             <div className={styles.contactForm}>
               <h3 className={styles.formTitle}>Send a Message</h3>
-              <form className={styles.form} action={`mailto:${personal.email}`} method="POST">
-                <div className={styles.formRow}>
-                  <div className={styles.formGroup}>
-                    <label htmlFor="name" className="label-tag">Name</label>
-                    <input id="name" type="text" name="name" placeholder="Your name" className={styles.input} required />
-                  </div>
-                  <div className={styles.formGroup}>
-                    <label htmlFor="email" className="label-tag">Email</label>
-                    <input id="email" type="email" name="email" placeholder="you@company.com" className={styles.input} required />
-                  </div>
-                </div>
-                <div className={styles.formGroup}>
-                  <label htmlFor="subject" className="label-tag">Subject</label>
-                  <input id="subject" type="text" name="subject" placeholder="What are you building?" className={styles.input} required />
-                </div>
-                <div className={styles.formGroup}>
-                  <label htmlFor="message" className="label-tag">Message</label>
-                  <textarea
-                    id="message"
-                    name="message"
-                    rows={6}
-                    placeholder="Tell me about your project, its challenges, and how I can help..."
-                    className={styles.textarea}
-                    required
-                  />
-                </div>
-                <button type="submit" className={`btn-primary ${styles.submitBtn}`}>
-                  Send Message
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
-                    <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
-                  </svg>
-                </button>
-              </form>
+              <ContactForm styles={styles} />
             </div>
           </div>
         </div>

@@ -95,8 +95,8 @@ export default function SkillsPage() {
               </div>
               <h2 className={styles.panelTitle}>Engineering Leadership</h2>
               <ul className={styles.leadershipList}>
-                {leadershipItems.map((item, i) => (
-                  <li key={i} className={styles.leadershipItem}>
+                {leadershipItems.map((item) => (
+                  <li key={item} className={styles.leadershipItem}>
                     <span className={styles.checkIcon}>
                       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
                         <polyline points="20 6 9 17 4 12" />
@@ -141,8 +141,8 @@ export default function SkillsPage() {
             </p>
           </div>
           <div className={styles.impactGrid}>
-            {engineeringImpact.map((project, i) => (
-              <div key={i} className={`card card-accent ${styles.impactCard}`}>
+            {engineeringImpact.map((project) => (
+              <div key={project.title} className={`card card-accent ${styles.impactCard}`}>
                 <div className={styles.impactHeader}>
                   <div>
                     <p className="label-primary" style={{ marginBottom: 8 }}>{project.company}</p>

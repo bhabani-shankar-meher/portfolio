@@ -34,7 +34,7 @@ export default function ExperiencePage() {
         <div className="container">
           <div className={styles.timeline}>
             {experiences.map((exp, i) => (
-              <div key={i} className={styles.timelineItem}>
+              <div key={exp.company} className={styles.timelineItem}>
                 {/* Connector */}
                 <div className={styles.connector}>
                   <div className={styles.connectorDot}>
@@ -62,8 +62,8 @@ export default function ExperiencePage() {
                   </div>
 
                   <ul className={styles.highlights}>
-                    {exp.highlights.map((h, j) => (
-                      <li key={j} className={styles.highlight}>
+                    {exp.highlights.map((h) => (
+                      <li key={h} className={styles.highlight}>
                         <span className={styles.highlightBullet} />
                         <p>{h}</p>
                       </li>
@@ -91,12 +91,12 @@ export default function ExperiencePage() {
             </div>
             <h2>Technical Mastery</h2>
             <p className={styles.sectionDesc}>
-              Core areas of deep specialization built over a decade of enterprise engineering.
+              Core areas of deep specialization built over 5+ years of enterprise engineering.
             </p>
           </div>
           <div className={styles.masteryGrid}>
-            {technicalMastery.map((item, i) => (
-              <div key={i} className={`card card-accent ${styles.masteryCard}`}>
+            {technicalMastery.map((item) => (
+              <div key={item.area} className={`card card-accent ${styles.masteryCard}`}>
                 <div className={styles.masteryIcon}>{item.icon}</div>
                 <h3 className={styles.masteryArea}>{item.area}</h3>
                 <p className={styles.masteryDesc}>{item.description}</p>

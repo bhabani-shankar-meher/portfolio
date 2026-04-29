@@ -19,18 +19,31 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://bsmdev.in'),
   title: {
     default: 'Bhabani Shankar Meher | Senior Full-Stack Engineer',
     template: '%s | Bhabani Shankar Meher',
   },
   description:
-    'Senior Full-Stack Engineer specializing in high-performance systems, microservices architecture, and precision engineering. 10+ years of experience across fintech, retail, and enterprise domains.',
+    'Senior Full-Stack Engineer specializing in high-performance systems, microservices architecture, and precision engineering. 5+ years of experience across fintech, retail, and enterprise domains.',
   keywords: ['Full-Stack Engineer', 'Next.js', 'React', 'Node.js', 'AWS', 'Software Architecture'],
   authors: [{ name: 'Bhabani Shankar Meher' }],
   openGraph: {
     type: 'website',
     locale: 'en_US',
+    url: 'https://bsmdev.in',
     siteName: 'Bhabani Shankar Meher — The Precise Architect',
+    title: 'Bhabani Shankar Meher | Senior Full-Stack Engineer',
+    description:
+      'Senior Full-Stack Engineer specializing in high-performance systems, microservices architecture, and precision engineering.',
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Bhabani Shankar Meher' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Bhabani Shankar Meher | Senior Full-Stack Engineer',
+    description:
+      'Senior Full-Stack Engineer specializing in high-performance systems and precision engineering.',
+    images: ['/og-image.png'],
   },
 };
 
@@ -39,7 +52,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en" className={`${spaceGrotesk.variable} ${inter.variable}`}>
       <body>
         <Navbar />
-        <main style={{ paddingTop: '72px' }}>
+        <main style={{ paddingTop: 'var(--navbar-height)' }}>
           {children}
         </main>
         <Footer />

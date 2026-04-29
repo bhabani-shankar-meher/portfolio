@@ -171,7 +171,7 @@ export const experiences = [
   {
     company: "Bounteous X Accolite",
     role: "Lead Software Engineer",
-    duration: "2021 — Present",
+    duration: "2026 — Present",
     logo: "B",
     highlights: [
       "Architected a distributed micro-frontend ecosystem supporting 12+ enterprise brands.",
@@ -188,7 +188,7 @@ export const experiences = [
   {
     company: "Wipro",
     role: "Senior Software Engineer",
-    duration: "2018 — 2021",
+    duration: "2021 — 2025",
     logo: "W",
     highlights: [
       "Developed high-throughput financial trading interfaces for Fortune 500 banking clients.",
@@ -235,7 +235,7 @@ export const education = [
   {
     degree: "M.Tech in Software Systems",
     institution: "BITS Pilani",
-    year: "2016 — 2018",
+    year: "2020 — 2024",
     description:
       "Postgraduate specialization in distributed systems, software architecture, and advanced algorithms.",
     logo: "BP",
@@ -243,7 +243,7 @@ export const education = [
   {
     degree: "BCA (Computer Applications)",
     institution: "Sambalpur University",
-    year: "2012 — 2015",
+    year: "2017 — 2020",
     description:
       "Foundation in computer science fundamentals, data structures, and application development.",
     logo: "SU",

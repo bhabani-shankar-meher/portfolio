@@ -80,8 +80,8 @@ export default function HomePage() {
 
 const architect = {
   name: "Bhabani Shankar",
-  stack: ["React", "Next.js", Node.js","Express",
-          "AWS", "TypeScript", "MongoDB],
+  stack: ["React", "Next.js", "Node.js",
+          "AWS", "TypeScript", "MongoDB"],
   philosophy: "precision first",
 };`}</pre>
               </div>
@@ -109,8 +109,8 @@ const architect = {
             </p>
           </div>
           <div className={styles.philosophyGrid}>
-            {philosophyItems.map((item, i) => (
-              <div key={i} className={`card card-accent ${styles.philosophyCard}`}>
+            {philosophyItems.map((item) => (
+              <div key={item.title} className={`card card-accent ${styles.philosophyCard}`}>
                 <div className={styles.philosophyIcon}>{item.icon}</div>
                 <h3 className={styles.philosophyTitle}>{item.title}</h3>
                 <p className={styles.philosophyDesc}>{item.description}</p>
