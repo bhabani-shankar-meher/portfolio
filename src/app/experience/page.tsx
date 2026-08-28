@@ -47,7 +47,7 @@ export default function ExperiencePage() {
                 <div className={styles.experienceCard}>
                   <div className={styles.expHeader}>
                     <div className={styles.expInfo}>
-                      <p className="label-primary" style={{ marginBottom: 6 }}>{exp.duration}</p>
+                      <p className="label-primary label-spaced">{exp.duration}</p>
                       <h2 className={styles.expCompany}>{exp.company}</h2>
                       <h3 className={styles.expRole}>{exp.role}</h3>
                     </div>

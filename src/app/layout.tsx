@@ -3,6 +3,8 @@ import { Space_Grotesk, Inter } from 'next/font/google';
 import '@/styles/globals.css';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
+import PersonJsonLd from '@/components/PersonJsonLd';
+import { SITE_URL } from '@/lib/config';
 
 const spaceGrotesk = Space_Grotesk({
   subsets: ['latin'],
@@ -19,7 +21,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://bsmdev.in'),
+  metadataBase: new URL(SITE_URL),
   title: {
     default: 'Bhabani Shankar Meher | Senior Full-Stack Engineer',
     template: '%s | Bhabani Shankar Meher',
@@ -31,19 +33,17 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://bsmdev.in',
+    url: SITE_URL,
     siteName: 'Bhabani Shankar Meher — The Precise Architect',
     title: 'Bhabani Shankar Meher | Senior Full-Stack Engineer',
     description:
       'Senior Full-Stack Engineer specializing in high-performance systems, microservices architecture, and precision engineering.',
-    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Bhabani Shankar Meher' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Bhabani Shankar Meher | Senior Full-Stack Engineer',
     description:
       'Senior Full-Stack Engineer specializing in high-performance systems and precision engineering.',
-    images: ['/og-image.png'],
   },
 };
 
@@ -51,6 +51,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className={`${spaceGrotesk.variable} ${inter.variable}`}>
       <body>
+        <PersonJsonLd />
         <Navbar />
         <main style={{ paddingTop: 'var(--navbar-height)' }}>
           {children}

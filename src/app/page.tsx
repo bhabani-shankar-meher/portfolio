@@ -28,7 +28,7 @@ export default function HomePage() {
           <div className={styles.heroInner}>
             <div className={styles.heroContent}>
               <div className={styles.badge}>
-                <span className={styles.badgeDot} />
+                <span className={styles.badgeDot} aria-hidden="true" />
                 <span className="label-primary">Available for Opportunities</span>
               </div>
               <h1 className={`${styles.heroTitle} display-lg`}>
@@ -54,7 +54,7 @@ export default function HomePage() {
               <div className={styles.heroCta}>
                 <Link href="/experience" className="btn-primary">
                   View My Work
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden="true">
                     <path d="M5 12h14M12 5l7 7-7 7"/>
                   </svg>
                 </Link>
@@ -207,7 +207,7 @@ const architect = {
             <div className={styles.ctaButtons}>
               <a href={`mailto:${personal.email}`} className="btn-primary">
                 Start a Conversation
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden="true">
                   <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
                 </svg>
               </a>

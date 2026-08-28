@@ -12,6 +12,7 @@ export const personal = {
   linkedin: "https://www.linkedin.com/in/bhabani-shankar-meher/",
   email: "bhabani.meher@outlook.com",
   location: "India (Remote-First)",
+  availability: "Available for Select Opportunities",
 };
 
 export const philosophyItems = [
@@ -250,7 +251,15 @@ export const education = [
   },
 ];
 
-export const certifications = [
+type Certification = {
+  name: string;
+  issuer: string;
+  year: string;
+  badge: string;
+  verifyUrl?: string;
+};
+
+export const certifications: Certification[] = [
   {
     name: "AWS Certified Solutions Architect",
     issuer: "Amazon Web Services",

@@ -31,7 +31,7 @@ export default function Footer() {
           </div>
 
           <div className={styles.links}>
-            <p className="label-tag" style={{ marginBottom: '16px' }}>Navigation</p>
+            <p className="label-tag label-spaced-lg">Navigation</p>
             <ul>
               {navLinks.map((link) => (
                 <li key={link.href}>
@@ -42,18 +42,18 @@ export default function Footer() {
           </div>
 
           <div className={styles.contact}>
-            <p className="label-tag" style={{ marginBottom: '16px' }}>Get in Touch</p>
+            <p className="label-tag label-spaced-lg">Get in Touch</p>
             <a href={`mailto:${personal.email}`} className={styles.email}>{personal.email}</a>
             <p className={styles.location}>
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
                 <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
                 <circle cx="12" cy="10" r="3"/>
               </svg>
               {personal.location}
             </p>
             <p className={styles.availability}>
-              <span className={styles.dot} />
-              Available for Select Opportunities
+              <span className={styles.dot} aria-hidden="true" />
+              {personal.availability}
             </p>
           </div>
         </div>

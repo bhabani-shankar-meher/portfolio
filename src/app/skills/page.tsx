@@ -53,7 +53,14 @@ export default function SkillsPage() {
                       <span className={styles.stackName}>{item.name}</span>
                       <span className={styles.stackLevel}>{item.level}%</span>
                     </div>
-                    <div className="progress-bar">
+                    <div
+                      className="progress-bar"
+                      role="progressbar"
+                      aria-valuenow={item.level}
+                      aria-valuemin={0}
+                      aria-valuemax={100}
+                      aria-label={item.name}
+                    >
                       <div
                         className="progress-fill"
                         style={{ width: `${item.level}%` }}
@@ -98,7 +105,7 @@ export default function SkillsPage() {
                 {leadershipItems.map((item) => (
                   <li key={item} className={styles.leadershipItem}>
                     <span className={styles.checkIcon}>
-                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden="true">
                         <polyline points="20 6 9 17 4 12" />
                       </svg>
                     </span>
@@ -145,7 +152,7 @@ export default function SkillsPage() {
               <div key={project.title} className={`card card-accent ${styles.impactCard}`}>
                 <div className={styles.impactHeader}>
                   <div>
-                    <p className="label-primary" style={{ marginBottom: 8 }}>{project.company}</p>
+                    <p className="label-primary label-spaced">{project.company}</p>
                     <h3 className={styles.impactTitle}>{project.title}</h3>
                   </div>
                   <div className={styles.impactBadge}>

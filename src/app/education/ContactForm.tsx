@@ -15,6 +15,7 @@ export default function ContactForm({ styles }: { styles: Styles }) {
       email: (form.elements.namedItem('email') as HTMLInputElement).value,
       subject: (form.elements.namedItem('subject') as HTMLInputElement).value,
       message: (form.elements.namedItem('message') as HTMLTextAreaElement).value,
+      company: (form.elements.namedItem('company') as HTMLInputElement).value,
     };
     try {
       const res = await fetch('/api/contact', {
@@ -34,6 +35,14 @@ export default function ContactForm({ styles }: { styles: Styles }) {
 
   return (
     <form className={styles.form} onSubmit={handleSubmit}>
+      <input
+        type="text"
+        name="company"
+        tabIndex={-1}
+        autoComplete="off"
+        aria-hidden="true"
+        className="visually-hidden"
+      />
       <div className={styles.formRow}>
         <div className={styles.formGroup}>
           <label htmlFor="name" className="label-tag">Name</label>
@@ -60,12 +69,12 @@ export default function ContactForm({ styles }: { styles: Styles }) {
         />
       </div>
       {status === 'error' && (
-        <p style={{ color: 'var(--error)', marginBottom: '12px' }}>Something went wrong. Please try again.</p>
+        <p role="alert" style={{ color: 'var(--error)', marginBottom: '12px' }}>Something went wrong. Please try again.</p>
       )}
       <button type="submit" className={`btn-primary ${styles.submitBtn}`} disabled={status === 'sending'}>
         {status === 'sending' ? 'Sending…' : 'Send Message'}
         {status !== 'sending' && (
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden="true">
             <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
           </svg>
         )}
